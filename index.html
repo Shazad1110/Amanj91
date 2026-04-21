@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شابڵۆد ٢٠٢٦</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #000000;
+            --card-bg: rgba(255, 255, 255, 0.1);
+            --text-color: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 25px 25px;
+            color: var(--text-color);
+            font-family: 'Noto Sans Arabic', Tahoma, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .main-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin: 10px 0;
+        }
+
+        .sub-title {
+            font-size: 1rem;
+            opacity: 0.8;
+            max-width: 400px;
+            text-align: center;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .social-icons a {
+            color: #fff;
+            font-size: 24px;
+            transition: 0.3s;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 15px;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        /* ستایلی دووگمەکان */
+        .custom-btn {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 18px;
+            padding: 10px 15px;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #fff;
+            transition: 0.3s;
+            /* بۆ ئەوەی ڕەسمەکە بچێتە لای چەپ لە سیستەمی RTL */
+            flex-direction: row-reverse; 
+        }
+
+        .custom-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-img {
+            width: 45px;
+            height: 45px;
+            border-radius: 12px;
+            object-fit: cover;
+            /* مەودای ڕەسمەکە لە لای چەپ */
+            margin-right: 15px; 
+        }
+
+        .btn-text {
+            flex-grow: 1;
+            text-align: center;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .telegram-footer {
+            margin-top: 10px;
+            font-size: 30px;
+            color: #0088cc;
+            display: inline-block;
+        }
+
+        @media (min-width: 768px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+                max-width: 700px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <img src="icon.png" alt="Icon" class="profile-pic">
+
+    <h1 class="main-title">لێرە دەمان دۆزیتەوە</h1>
+    
+    <p class="sub-title">
+        فێربە چۆن زۆرترین سوود لە 🎮 💻 📱 ئامێرەکانت وەربگریت بە ئامۆژگاری ئاسان و خۆش
+    </p>
+
+    <div class="social-icons">
+        <a href="https://www.threads.com/@kurdtips?igshid=NTc4MTIwNjQ2YQ=="><i class="fab fa-twitter"></i></a>
+        <a href="https://www.snapchat.com/add/topglitt?share_id=WVnFsWvIfcg&locale=en-US"><i class="fab fa-snapchat"></i></a>
+        <a href="https://www.instagram.com/kurdtips?igsh=MWR6azI4YnhxbmJ5Yw%3D%3D&utm_source=qr"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@kurdtips?_t=zs-8x2upqvinmc&_r=1"><i class="fab fa-tiktok"></i></a>
+        <a href="https://youtube.com/@kurdtips?si=NWO6ZUKxoZHLyNHH"><i class="fab fa-youtube"></i></a>
+    </div>
+
+    <div class="grid-container">
+        <a href="https://www.instagram.com/kurdtips?igsh=MWR6azI4YnhxbmJ5Yw%3D%3D&utm_source=qr" class="custom-btn">
+            <img src="Instagram.png" alt="" class="btn-img">
+            <span class="btn-text">lnstagram</span>
+        </a>
+        <a href="https://youtube.com/@kurdtips?si=NWO6ZUKxoZHLyNHH" class="custom-btn">
+            <img src="YouTube.png" alt="" class="btn-img">
+            <span class="btn-text">Youtube</span>
+        </a>
+        <a href="https://t.me/topglit" class="custom-btn">
+            <img src="Telegram.png" alt="" class="btn-img">
+            <span class="btn-text">Telegram Chat</span>
+        </a>
+        <a href="https://t.me/kurdlit" class="custom-btn">
+            <img src="chanal.png" alt="" class="btn-img">
+            <span class="btn-text">Kurdips Chanel</span>
+        </a>
+        <a href="https://www.facebook.com/share/1Vyf551Dnr/?mibextid=wwXIfr" class="custom-btn">
+            <img src="facebook.png" alt="" class="btn-img">
+            <span class="btn-text">facebook</span>
+        </a>
+        <a href="https://www.snapchat.com/add/topglitt?share_id=WVnFsWvIfcg&locale=en-US" class="custom-btn">
+            <img src="Snapchat.png" alt="" class="btn-img">
+            <span class="btn-text">SnapChat</span>
+        </a>
+        <a href="https://share.upscrolled.com/en/user/45ad334d-3ac3-44e9-98fb-1f8ecd0a8e31/" class="custom-btn">
+            <img src="Upsccroled.png" alt="" class="btn-img">
+            <span class="btn-text">Upsccroled</span>
+        </a>
+    </div>
+
+    <footer>
+        <p class="copyright">پارێزراوە بۆ شابڵۆد©٢٠٢٦</p>
+        <a href="https://t.me/ShBlod" class="telegram-footer">
+            <i class="fab fa-telegram"></i>
+        </a>
+    </footer>
+
+</body>
+</html>
